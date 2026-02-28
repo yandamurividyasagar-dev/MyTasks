@@ -1,0 +1,112 @@
+.app-container {
+  min-height: 100vh;
+  background-color: #131213;
+  font-family: Roboto, sans-serif;
+  color: #f8fafc;
+  display: flex;
+}
+
+/* LEFT FORM PANEL */
+
+.form-section {
+  width: 40%;
+  background-color: #1a171d;
+  padding: 32px;
+}
+
+.form-section h1 {
+  color: #f3aa4e;
+  font-size: 28px;
+  margin-bottom: 24px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 12px;
+  color: #f1f5f9;
+  margin-bottom: 6px;
+}
+
+input,
+select {
+  background-color: #f1f5f9;
+  border: none;
+  border-radius: 4px;
+  padding: 10px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  outline: none;
+}
+
+form button {
+  background-color: #f3aa4e;
+  color: #000000;
+  border: none;
+  border-radius: 6px;
+  padding: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 120px;
+}
+
+/* RIGHT TASK PANEL */
+
+.tasks-section {
+  width: 60%;
+  padding: 32px;
+}
+
+.tasks-section h1 {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+/* TAGS */
+
+.tags-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tag-btn {
+  background-color: transparent;
+  border: 1px solid #f3aa4e;
+  color: #f3aa4e;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.active-tag {
+  background-color: #f3aa4e;
+  border: none;
+  color: #000000;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+/* TASK LIST */
+
+.tasks-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.no-tasks {
+  color: #64748b;
+  font-size: 16px;
+  text-align: center;
+  margin-top: 40px;
+}

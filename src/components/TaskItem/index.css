@@ -1,0 +1,24 @@
+.task-item {
+  background-color: #323f4b;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-text {
+  margin: 0;
+  font-size: 14px;
+  color: #f8fafc;
+}
+
+.tag-text {
+  margin: 0;
+  font-size: 12px;
+  background-color: #f3aa4e;
+  color: #000000;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
